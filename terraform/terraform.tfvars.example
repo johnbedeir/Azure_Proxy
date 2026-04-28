@@ -1,0 +1,10 @@
+# Copy to terraform.tfvars and adjust if needed.
+# Subscription and tenant align with Azure_Cross_Platform/terraform.tfvars when sharing the same account.
+
+subscription_id = "subscription_id"
+tenant_id       = "tenant_id"
+location        = "location"
+
+# ssh_public_key = "ssh-rsa AAAA... user@host" # optional: set for SSH to the proxy VM; omit to use a random password (see terraform output proxy_admin_password)
+
+# ssh_cidr     = "203.0.113.10/32"
